@@ -1,58 +1,63 @@
-# travel-mode-recommender-trip-planner
-Smart travel mode recommendation and trip planning application.
-# ✈️ Travel Mode Recommender and Trip Planner
+# ✈️ Travel Mode Recommender & Trip Planner
 
-### Smart Travel Recommendations Made Simple
+A Python-based travel planning application built using Streamlit, designed to help users explore travel options and plan their journeys.
 
-## 🌍 About the Project
+## 🌐 Live Demo
 
-Travel Mode Recommender and Trip Planner is a Python-based application designed to help users choose suitable modes of transportation and plan their trips conveniently.
+**Try the application:**  
+https://travel-mode-recommender-trip-planner-mtvcedpid7m4pv8qq9ets9.streamlit.app/
 
-The project aims to make travel planning easier through travel mode recommendations and trip-planning functionality.
+## 🚀 Project Overview
 
-## 🎯 Objectives
+The Travel Mode Recommender & Trip Planner is a software project that combines Python and data science libraries to support travel mode recommendations and trip planning.
 
-- Recommend suitable travel modes.
-- Simplify the trip-planning process.
-- Help users make convenient travel decisions.
-- Provide an accessible travel-planning experience.
+## ✨ Key Areas
 
-## ✨ Key Features
+- Travel mode recommendation
+- Trip planning
+- Interactive application interface
+- Data processing and analysis
 
-- 🚗 Travel Mode Recommendation
-- 🗺️ Trip Planning
-- ✈️ Travel Option Selection
-- 🌍 Convenient Travel Planning
+## 🛠️ Technologies Used
 
-## 🛠️ Technology Stack
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
 
-- **Programming Language:** Python
+## ⚙️ Run Locally
 
-## 🚀 Live Demo
+Clone the repository:
 
-Try the application here:
+```bash
+git clone https://github.com/Banashree-008/travel-mode-recommender-trip-planner.git
+```
 
-[Add your deployed project URL here]
+Install dependencies:
 
-## 💻 Installation and Usage
+```bash
+pip install -r requirements.txt
+```
 
-1. Clone this repository.
-2. Navigate to the project directory.
-3. Install the required dependencies listed in `requirements.txt`, if provided.
-4. Run the application using its appropriate Python entry-point file.
+Run the application (replace `app.py` if your main file has another name):
+
+```bash
+streamlit run app.py
+```
 
 ## 👩‍💻 Developer
 
-**Banashree G Jois**
+**Banashree G Jois**  
+Diploma in Computer Science and Engineering  
+Bengaluru, Karnataka, India
 
-Diploma in Computer Science and Engineering
+## 🎯 Project Status
 
-## 🎓 Project Status
-
-Completed and deployed online.
+Completed and deployed using Streamlit Community Cloud.
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
-
-*Turning ideas into technology, one project at a time.*
+⭐ If you find this project interesting, feel free to explore the live application and repository.
